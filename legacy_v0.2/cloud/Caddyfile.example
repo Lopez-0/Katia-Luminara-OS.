@@ -1,0 +1,11 @@
+# Replace 203.0.113.10 with the VM's actual public IPv4 address.
+# nip.io resolves this hostname to the embedded IP; Caddy requests a TLS certificate.
+203.0.113.10.nip.io {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:3000
+    header {
+        -Server
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+    }
+}
