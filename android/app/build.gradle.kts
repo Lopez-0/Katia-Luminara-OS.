@@ -22,7 +22,7 @@ android {
         minSdk = 26
         targetSdk = 28
         versionCode = 4
-        versionName = "0.3.1-offline-alpha"
+        versionName = "0.3.2-offline-alpha"
         ndk { abiFilters += "arm64-v8a" }
         if (!usePrebuiltNativeLibrary) {
             externalNativeBuild {
