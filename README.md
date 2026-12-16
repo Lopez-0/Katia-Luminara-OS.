@@ -1,4 +1,4 @@
-# Katia Luminara OS · v0.3.0 Offline Alpha
+# Katia Luminara OS · v0.3.1 Offline Alpha
 
 **Prioridad de esta versión: conversación local en el Motorola, sin servidor y sin Internet durante la inferencia.**
 
@@ -24,7 +24,7 @@ El permiso de Internet existe solamente para la descarga inicial del modelo. El 
 - Esta es una alfa de texto local, no una versión con la capacidad de un modelo en la nube.
 - El Moto G20 tiene recursos limitados. El modelo de 0.6B y el contexto corto son una primera hipótesis de compatibilidad, no una garantía de velocidad.
 - La voz offline depende de que Android ya tenga una voz española descargada. No se fuerza reconocimiento de voz porque el servicio estándar puede depender de Internet.
-- No se ha generado APK en este entorno: falta Android SDK/NDK. Tampoco se ha probado en el teléfono físico.
+- El APK debug ya compiló en GitHub Actions (corrida #5, 2026-12-13); aún no se ha probado en el teléfono físico.
 - La primera compilación necesita Internet para descargar el código fuente fijado de llama.cpp. La app terminada no necesita Internet para conversar.
 
 ## Compilar
@@ -39,4 +39,4 @@ El permiso de Internet existe solamente para la descarga inicial del modelo. El 
 - `legacy_v0.2/`: backend y scripts de nube de la versión anterior, conservados como referencia pero no utilizados por esta app offline.
 
 ## Obtener un APK sin computadora
-Se añadió un flujo de compilación en GitHub Actions. Consulta `GITHUB_BUILD_GUIDE.md`. La primera ejecución compilará el motor nativo `llama.cpp`; si encuentra errores, habrá que corregirlos antes de tener un APK instalable. El flujo genera un APK debug, no una versión de producción firmada.
+El flujo de compilación en GitHub Actions ya generó un APK debug: la corrida #5 de "Build Katia Luminara APK" (2026-12-13) terminó con éxito y dejó el artefacto `katia-luminara-debug-apk` (aprox. 15.2 MB). Consulta `GITHUB_BUILD_GUIDE.md`. El artefacto de Actions caduca con el tiempo; queda pendiente publicar un Release con el APK adjunto para descarga permanente. Es un APK debug, no una versión de producción firmada.
