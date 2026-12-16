@@ -2,6 +2,8 @@
 
 Este proyecto incluye `.github/workflows/android-apk.yml`. GitHub compila el APK en una máquina Linux temporal; no compila en el Motorola.
 
+La primera compilación exitosa fue la corrida #5 del 2026-12-13, tras cuatro corridas fallidas el mismo día. El artefacto generado se llama `katia-luminara-v0.3.2-debug-apk`.
+
 ## Requisitos
 - Una cuenta de GitHub.
 - Crear un repositorio **público** para que el uso de runners estándar sea gratuito y sin consumir la cuota mensual de minutos.
@@ -15,14 +17,14 @@ No se necesitan claves API, tarjeta, servidor propio ni publicar el modelo GGUF.
 3. Selecciona **Build Katia Luminara APK**.
 4. Pulsa **Run workflow**.
 5. Espera a que termine el trabajo. Si falla, abre el trabajo y conserva el log completo del primer paso rojo para corregirlo.
-6. En la página de la ejecución, baja a **Artifacts** y descarga `katia-luminara-v0.3.1-debug-apk`.
+6. En la página de la ejecución, baja a **Artifacts** y descarga `katia-luminara-v0.3.2-debug-apk`.
 7. Extrae el ZIP del artefacto. Instala `app-debug.apk` en Android y compara su SHA-256 con `SHA256SUMS.txt` si tienes una herramienta de hash.
 
 ## Privacidad y costes
 - El repositorio público hace visible el código fuente. No subir datos personales, contraseñas, tokens ni claves.
 - GitHub documenta que los runners estándar son gratuitos para repositorios públicos. Mantén el repositorio público y no selecciones runners de mayor tamaño.
-- Los artefactos de Actions caducan a los 7 días en este workflow; descarga el APK a tiempo.
+- Los artefactos de Actions caducan a los 90 días en este workflow; descarga el APK a tiempo o publícalo en un Release.
 - Este flujo no firma una versión de producción. Produce un APK `debug` para pruebas e instalación manual.
 
 ## Límite importante
-El workflow automatiza una compilación real, pero no demuestra por adelantado que el código nativo compile correctamente. La primera ejecución es la prueba decisiva. No se debe llamar al APK funcional hasta que el workflow termine correctamente y se pruebe en el Moto G20, incluida una prueba en modo avión después de descargar el modelo.
+El workflow ya demostró que el código compila (corrida #5, 2026-12-13), pero eso no basta para llamar funcional al APK: falta probarlo en el Moto G20, incluida una prueba en modo avión después de descargar el modelo.

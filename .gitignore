@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores: nunca versionar llaves de firma
+*.jks
+*.keystore
+
+# Modelos locales: se descargan desde la app, no se versionan
+*.gguf
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

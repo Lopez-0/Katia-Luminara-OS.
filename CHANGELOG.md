@@ -5,7 +5,7 @@
 - Añadida guía de compilación móvil con Code on the Go + COTG NDK.
 - Gradle ahora puede empaquetar una biblioteca JNI precompilada desde `app/src/main/jniLibs/arm64-v8a/`, evitando una segunda compilación CMake durante el build APK.
 - Se conserva la ruta original Android Studio + NDK para escritorio.
-- APK debug compilado con éxito en GitHub Actions (corrida #5, 2026-12-13), tras corregir `const val SYSTEM_PROMPT` a `val` en `MainActivity.kt`; artefacto `katia-luminara-debug-apk` (aprox. 15.2 MB).
+- APK debug compilado con éxito en GitHub Actions (corrida #5, 2026-12-13), tras corregir `const val SYSTEM_PROMPT` a `val` en `MainActivity.kt`; artefacto `katia-luminara-v0.3.2-debug-apk` (aprox. 15.2 MB).
 - Pendiente: instalar y probar en el Moto G20; publicar un Release con el APK adjunto.
 
 ## v0.3.0 · Offline Alpha
