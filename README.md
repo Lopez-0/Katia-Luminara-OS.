@@ -44,4 +44,4 @@ El permiso de Internet existe solamente para la descarga inicial del modelo. El 
 - `legacy_v0.2/`: backend y scripts de nube de la versión anterior, conservados como referencia pero no utilizados por esta app offline.
 
 ## Obtener un APK sin computadora
-El flujo de compilación en GitHub Actions ya generó un APK debug: la corrida #5 de "Build Katia Luminara APK" (2026-12-13) terminó con éxito y dejó el artefacto `katia-luminara-v0.3.2-debug-apk` (aprox. 15.2 MB). Consulta `GITHUB_BUILD_GUIDE.md`. El artefacto de Actions caduca (retención de 90 días); queda pendiente publicar un Release con el APK adjunto para descarga permanente. Es un APK debug, no una versión de producción firmada.
+El flujo de compilación en GitHub Actions ya generó un APK debug: la corrida #5 de "Build Katia Luminara APK" (2026-12-13) terminó con éxito y dejó el artefacto `katia-luminara-v0.3.2-debug-apk` (aprox. 15.2 MB). Consulta `GITHUB_BUILD_GUIDE.md`. El artefacto de Actions caduca (retención de 7 días); queda pendiente publicar un Release con el APK adjunto para descarga permanente. Es un APK debug, no una versión de producción firmada.

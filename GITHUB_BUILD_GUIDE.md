@@ -23,7 +23,7 @@ No se necesitan claves API, tarjeta, servidor propio ni publicar el modelo GGUF.
 ## Privacidad y costes
 - El repositorio público hace visible el código fuente. No subir datos personales, contraseñas, tokens ni claves.
 - GitHub documenta que los runners estándar son gratuitos para repositorios públicos. Mantén el repositorio público y no selecciones runners de mayor tamaño.
-- Los artefactos de Actions caducan a los 90 días en este workflow; descarga el APK a tiempo o publícalo en un Release.
+- Los artefactos de Actions caducan a los 7 días en este workflow; descarga el APK a tiempo o publícalo en un Release.
 - Este flujo no firma una versión de producción. Produce un APK `debug` para pruebas e instalación manual.
 
 ## Límite importante
